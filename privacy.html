@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3ede0">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="No sign-up is needed. Game records stay on your device. Ads start off, and you can play every daily round without turning them on.">
+<title>Privacy Policy · One More Round</title>
+<link rel="icon" type="image/png" href="seal.png">
+<script>(() => {
+  const titles = {"en":"Privacy Policy · One More Round","zh-Hans":"隐私政策 · 再来一局","zh-Hant":"隱私權政策 · 再來一局","ja":"プライバシーポリシー · もう一局"};
+  const language = (raw) => {
+    const v = (raw || '').toLowerCase().replaceAll('_','-');
+    if (/^(zh|cmn)(-|$)/.test(v)) return /-(hant|hk|tw|mo)(-|$)/.test(v) && !v.includes('-hans') ? 'zh-Hant' : 'zh-Hans';
+    if (/^ja(-|$)/.test(v)) return 'ja';
+    if (/^en(-|$)/.test(v)) return 'en';
+  };
+  const saved = new URLSearchParams(location.search).get('lang');
+  const lang = language(saved) || (navigator.languages || [navigator.language]).map(language).find(Boolean) || 'en';
+  document.documentElement.lang = lang;
+  document.title = titles[lang];
+  document.addEventListener('click', e => document.querySelectorAll('.languages[open]').forEach(el => {
+    if (!el.contains(e.target)) el.open = false;
+  }));
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    document.querySelectorAll('.languages[open]').forEach(el => { el.open = false; el.querySelector('summary').focus(); });
+  });
+})();</script>
+<link rel="stylesheet" href="site.css">
+<noscript><style>.edition{display:block!important}.edition+.edition{margin-top:60px}</style></noscript>
+</head>
+<body>
+<div id="top-en" lang="en" class="edition">
+<header>
+<a class="brand" href="index.html?lang=en"><img src="seal.png" width="50" height="50" alt="">One More Round</a>
+<nav><a href="index.html?lang=en">Support</a><a href="privacy.html?lang=en" aria-current="page">Privacy Policy</a></nav>
+<details class="languages"><summary aria-label="Language · English"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.4"/><ellipse cx="10" cy="10" rx="3.7" ry="8.4"/><path d="M2 10h16M3 6q7 1.6 14 0M3 14q7-1.6 14 0"/></svg>English<i aria-hidden="true"></i></summary><div><a lang="en" hreflang="en" href="privacy.html?lang=en#top-en" aria-current="true">English</a><a lang="zh-Hans" hreflang="zh-Hans" href="privacy.html?lang=zh-Hans#top-zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="privacy.html?lang=zh-Hant#top-zh-Hant">繁體中文</a><a lang="ja" hreflang="ja" href="privacy.html?lang=ja#top-ja">日本語</a></div></details>
+</header>
+<main>
+<div class="hero">
+<div><h1>Privacy Policy</h1>
+<p>No sign-up is needed. Game records stay on your device. Ads start off, and you can play every daily round without turning them on.</p>
+<time datetime="2026-12-29">Updated December 29, 2026</time></div>
+<svg class="games" aria-hidden="true" viewBox="0 0 266 87" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-10 40 46)"><circle cx="40" cy="46" r="30"/><path d="M40 16V7M33 6h14M66 26l4-5M40 23v3M40 66v3M17 46h3M60 46h3"/><path d="M40 46l14-13" stroke="var(--red)"/><circle cx="40" cy="46" r="3.5" fill="var(--red)" stroke="none"/></g><g transform="rotate(5 134 44)"><path d="M105 26 141 11 167 32 157 64 117 76 100 56Z" fill="var(--cream)"/><path d="M105 26 127 17 144 68 117 76 100 56Z" fill="var(--red)" opacity=".16" stroke="none"/><path d="M123 6 148 80" stroke="var(--red)"/><circle cx="135.5" cy="43" r="4" fill="var(--red)" stroke="none"/></g><g transform="rotate(-6 222 42)" stroke-width="4.4"><circle cx="201" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="201" cy="43" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="43" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="43" r="6.5" stroke-dasharray="30 11" stroke="var(--red)" transform="rotate(150 243 43)"/><circle cx="201" cy="64" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="64" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="64" r="6.5" stroke-dasharray="30 11" /></g></svg>
+</div>
+<div class="columns policy"><aside class="toc"><h2>On this page</h2><ol><li><a href="#en-s1">Who runs the app</a></li><li><a href="#en-s2">Game records on your device</a></li><li><a href="#en-s3">Sharing and challenges</a></li><li><a href="#en-s4">Purchases and subscriptions</a></li><li><a href="#en-s5">Optional advertising</a></li><li><a href="#en-s6">Changing your ad choices</a></li><li><a href="#en-s7">Support and this website</a></li><li><a href="#en-s8">Retention and deletion</a></li><li><a href="#en-s9">Children and families</a></li><li><a href="#en-s10">Your choices and contact</a></li></ol></aside>
+<article><section id="en-s1"><h2><span class="num" aria-hidden="true">01</span>Who runs the app</h2><p>上海乐始信息科技有限公司 operates One More Round for iPhone and these support pages. This policy explains what happens when you play, share results, make purchases, use optional ads or contact us.</p></section>
+<section id="en-s2"><h2><span class="num" aria-hidden="true">02</span>Game records on your device</h2><p>The app saves daily attempts, practice history, scores, streaks, archive results, profile statistics, stamps, settings and ad limits on your phone. It uses your device’s date and time zone to choose the daily puzzles and language settings to show the interface. We do not run a game account service, online leaderboard or cloud analytics service for your scores.</p></section>
+<section id="en-s3"><h2><span class="num" aria-hidden="true">03</span>Sharing and challenges</h2><p>The app keeps your optional nickname, a randomly generated player ID and up to 100 recent matches on your device. A challenge code contains your nickname if provided, the ID, date, games and scores. Anyone with the code can read its contents. Avoid putting contact details in your nickname.</p>
+<p>You decide whether to send a code or scorecard, which app to use and who receives it. The app reads a code you enter or paste, without automatically reading your clipboard. Scores are compared on the device without server verification. Recipients and messaging services may keep copies under their own policies.</p></section>
+<section id="en-s4"><h2><span class="num" aria-hidden="true">04</span>Purchases and subscriptions</h2><p>Apple processes billing, renewals, refunds and purchase restoration. The app uses StoreKit 2 to check signed transaction information, such as product, validity, expiration and revocation status, so the right features are available. We do not receive your full payment card details.</p>
+<p>Monthly and yearly Pro plans renew automatically unless canceled. Manage them in iPhone Settings → your name → Subscriptions. Restore eligible purchases from Today → Pro → Restore Purchases.</p>
+<div class="links"><a href="https://www.apple.com/legal/privacy/data/en/app-store/" rel="noreferrer">App Store &amp; Privacy <span aria-hidden="true">↗</span></a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noreferrer">Apple Standard License Agreement <span aria-hidden="true">↗</span></a><a href="https://support.apple.com/en-us/118428" rel="noreferrer">How to cancel a subscription <span aria-hidden="true">↗</span></a></div></section>
+<section id="en-s5"><h2><span class="num" aria-hidden="true">05</span>Optional advertising</h2><p>Ads are off by default. If you enable them, Google’s User Messaging Platform (UMP) checks which privacy choices apply in your region and may show a consent form. While enabled, the app checks again on launch. It only requests non-personalized ads through Google AdMob after the applicable checks pass. It does not ask for permission to track you across apps.</p>
+<p>Google may process your IP address and approximate location inferred from it, device or app identifiers, consent choices, ad impressions, taps, video views, app interactions, crash reports and performance data. The app does not request GPS access for ads.</p>
+<p>Google may use this data to check consent, deliver and limit ads, measure performance, prevent fraud, diagnose errors and improve its services. Non-personalized ads can still use identifiers for frequency limits and reporting. Google and its partners may process data in other countries.</p>
+<div class="links"><a href="https://policies.google.com/privacy" rel="noreferrer">Google Privacy Policy <span aria-hidden="true">↗</span></a><a href="https://developers.google.com/admob/ios/privacy/data-disclosure" rel="noreferrer">Google Mobile Ads SDK data disclosure <span aria-hidden="true">↗</span></a><a href="https://support.google.com/admob/answer/7676680" rel="noreferrer">How non-personalized ads work <span aria-hidden="true">↗</span></a><a href="https://developers.google.com/admob/ios/privacy" rel="noreferrer">Consent settings and Google UMP <span aria-hidden="true">↗</span></a></div></section>
+<section id="en-s6"><h2><span class="num" aria-hidden="true">06</span>Changing your ad choices</h2><p>In Guide → Privacy &amp; ads, choose Withdraw consent and turn off ads to stop new ad requests. Where available, use Google privacy options to review or change Google’s consent settings. Opening that form contacts Google. Turning ads off does not erase data previously processed by Google. Daily play remains available.</p></section>
+<section id="en-s7"><h2><span class="num" aria-hidden="true">07</span>Support and this website</h2><p>If you contact us, we use your email address, message and any attachments to respond and investigate the issue. Please omit passwords, payment data and other people’s details. The email provider processes messages for delivery.</p>
+<p>These pages use your browser language or the language selected in the URL. We do not set analytics cookies or embed advertising or analytics scripts. The hosting provider may process technical logs including IP address, browser information, page requested and time for delivery and security. External links open services governed by their own policies.</p></section>
+<section id="en-s8"><h2><span class="num" aria-hidden="true">08</span>Retention and deletion</h2><p>Local records remain until cleared or removed with the app. Select Scores → Clear records on this device to delete game history, stamps, nickname and challenge records. This does not reset ad preferences or limits, cancel subscriptions or erase copies shared elsewhere. Device backups are managed separately in iOS.</p>
+<p>We keep support messages only as needed to handle the request, resolve disputes or meet legal obligations. Apple and Google apply their own retention rules. Contact the relevant provider about information it holds.</p>
+<div class="links"><a href="https://www.apple.com/legal/privacy/data/en/app-store/" rel="noreferrer">App Store &amp; Privacy <span aria-hidden="true">↗</span></a><a href="https://policies.google.com/technologies/retention" rel="noreferrer">Google’s retention practices <span aria-hidden="true">↗</span></a><a href="https://support.google.com/policies/" rel="noreferrer">Google Privacy Help Center <span aria-hidden="true">↗</span></a></div></section>
+<section id="en-s9"><h2><span class="num" aria-hidden="true">09</span>Children and families</h2><p>The app is not directed specifically to children. Children should use it with a parent or guardian’s guidance. Parents can leave ads off and manage purchases on the device. If a child may have sent us personal information, please contact us to request review or deletion.</p></section>
+<section id="en-s10"><h2><span class="num" aria-hidden="true">10</span>Your choices and contact</h2><p>Depending on your location, you may have rights to access, correct, delete, restrict or object to processing of your information, withdraw consent, or contact a local privacy authority. Email us for privacy requests, including questions about information shared with a service provider. We may need to verify a request and cannot access records stored only on your phone.</p>
+<p>We will post updates on this page with the revised date.</p>
+<div class="links"><a href="mailto:quorthony@gmail.com" rel="noreferrer">quorthony@gmail.com</a></div></section></article></div>
+</main>
+<footer><div><span lang="zh-Hans">上海乐始信息科技有限公司</span><a href="mailto:quorthony@gmail.com">quorthony@gmail.com</a></div><a href="#top-en">Back to top ↑</a></footer>
+</div>
+<div id="top-zh-Hans" lang="zh-Hans" class="edition">
+<header>
+<a class="brand" href="index.html?lang=zh-Hans"><img src="seal.png" width="50" height="50" alt="">再来一局</a>
+<nav><a href="index.html?lang=zh-Hans">使用帮助</a><a href="privacy.html?lang=zh-Hans" aria-current="page">隐私政策</a></nav>
+<details class="languages"><summary aria-label="语言 · 简体中文"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.4"/><ellipse cx="10" cy="10" rx="3.7" ry="8.4"/><path d="M2 10h16M3 6q7 1.6 14 0M3 14q7-1.6 14 0"/></svg>简体中文<i aria-hidden="true"></i></summary><div><a lang="en" hreflang="en" href="privacy.html?lang=en#top-en">English</a><a lang="zh-Hans" hreflang="zh-Hans" href="privacy.html?lang=zh-Hans#top-zh-Hans" aria-current="true">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="privacy.html?lang=zh-Hant#top-zh-Hant">繁體中文</a><a lang="ja" hreflang="ja" href="privacy.html?lang=ja#top-ja">日本語</a></div></details>
+</header>
+<main>
+<div class="hero">
+<div><h1>隐私政策</h1>
+<p>无需注册，战绩保存在本机。广告默认关闭，保持关闭也能完成每天的三局挑战。</p>
+<time datetime="2026-12-29">更新于 2026 年 12 月 29 日</time></div>
+<svg class="games" aria-hidden="true" viewBox="0 0 266 87" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-10 40 46)"><circle cx="40" cy="46" r="30"/><path d="M40 16V7M33 6h14M66 26l4-5M40 23v3M40 66v3M17 46h3M60 46h3"/><path d="M40 46l14-13" stroke="var(--red)"/><circle cx="40" cy="46" r="3.5" fill="var(--red)" stroke="none"/></g><g transform="rotate(5 134 44)"><path d="M105 26 141 11 167 32 157 64 117 76 100 56Z" fill="var(--cream)"/><path d="M105 26 127 17 144 68 117 76 100 56Z" fill="var(--red)" opacity=".16" stroke="none"/><path d="M123 6 148 80" stroke="var(--red)"/><circle cx="135.5" cy="43" r="4" fill="var(--red)" stroke="none"/></g><g transform="rotate(-6 222 42)" stroke-width="4.4"><circle cx="201" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="201" cy="43" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="43" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="43" r="6.5" stroke-dasharray="30 11" stroke="var(--red)" transform="rotate(150 243 43)"/><circle cx="201" cy="64" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="64" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="64" r="6.5" stroke-dasharray="30 11" /></g></svg>
+</div>
+<div class="columns policy"><aside class="toc"><h2>本页目录</h2><ol><li><a href="#zh-Hans-s1">适用范围和运营方</a></li><li><a href="#zh-Hans-s2">保存在手机上的记录</a></li><li><a href="#zh-Hans-s3">分享成绩和好友挑战</a></li><li><a href="#zh-Hans-s4">购买和订阅</a></li><li><a href="#zh-Hans-s5">自选广告</a></li><li><a href="#zh-Hans-s6">调整或撤回广告授权</a></li><li><a href="#zh-Hans-s7">邮件联系与本网站</a></li><li><a href="#zh-Hans-s8">保存期限与删除</a></li><li><a href="#zh-Hans-s9">未成年人</a></li><li><a href="#zh-Hans-s10">你的权利与联系方式</a></li></ol></aside>
+<article><section id="zh-Hans-s1"><h2><span class="num" aria-hidden="true">01</span>适用范围和运营方</h2><p>上海乐始信息科技有限公司运营 iPhone 版《再来一局》和本支持网站。这份政策说明你在游戏、分享、购买、开启广告或联系我们时，相关信息会如何处理。</p></section>
+<section id="zh-Hans-s2"><h2><span class="num" aria-hidden="true">02</span>保存在手机上的记录</h2><p>App 在本机保存每日进度、练习记录、成绩、连续天数、往期成绩、能力统计、印章、偏好和广告次数。App 使用手机的日期和时区生成每日题目，根据语言设置显示界面。我们没有自建游戏账号系统、在线排行榜或云端战绩分析服务。</p></section>
+<section id="zh-Hans-s3"><h2><span class="num" aria-hidden="true">03</span>分享成绩和好友挑战</h2><p>本机还会保存选填的昵称、随机生成的玩家编号，以及最近 100 条交手记录。挑战码包含昵称（如有填写）、随机编号、日期、游戏项目和分数。拿到挑战码的人可以读出这些内容，请不要把联系方式写进昵称。</p>
+<p>是否分享挑战码或成绩卡、通过什么应用分享、发给谁，都由你决定。App 只处理你输入或粘贴的挑战码，不会自动读取剪贴板。比分在本机计算，未经服务器核验。接收人可能保留副本，分享平台也可能按其规则处理所收内容。</p></section>
+<section id="zh-Hans-s4"><h2><span class="num" aria-hidden="true">04</span>购买和订阅</h2><p>Apple 负责收款、续订、退款和恢复购买。App 通过 StoreKit 2 核对经签名的交易信息，包括商品、有效状态、到期及撤销情况，以提供相应权益。我们不会收到你的完整银行卡资料。</p>
+<p>Pro 月订阅和年订阅会自动续费，直至取消。你可以在 iPhone「设置 → 你的名字 → 订阅」中管理。要恢复符合条件的购买，请进入「今日 → Pro → 恢复购买」。</p>
+<div class="links"><a href="https://www.apple.com/legal/privacy/data/en/app-store/" rel="noreferrer">App Store 与隐私 <span aria-hidden="true">↗</span></a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noreferrer">Apple 标准许可协议 <span aria-hidden="true">↗</span></a><a href="https://support.apple.com/en-us/118428" rel="noreferrer">如何取消订阅 <span aria-hidden="true">↗</span></a></div></section>
+<section id="zh-Hans-s5"><h2><span class="num" aria-hidden="true">05</span>自选广告</h2><p>广告默认关闭。选择开启后，Google 用户消息平台（UMP）会核对所在地区的隐私要求，必要时显示授权表单。保持开启期间，App 每次启动都会重新检查。通过相应检查后，App 仅向 Google AdMob 请求非个性化广告，不申请跨 App 跟踪权限。</p>
+<p>Google 可能处理 IP 地址及由此推断的大致位置、设备或应用标识、授权选择、广告展示与点击、视频观看记录、应用互动、崩溃日志和性能数据。App 不会为广告申请 GPS 定位权限。</p>
+<p>这些信息可用于核对授权、投放广告、控制展示次数、统计效果、防止作弊、排查故障和改进服务。非个性化广告也可能使用标识符控制频次和汇总统计。Google 及其合作方可能在境外处理数据。</p>
+<div class="links"><a href="https://policies.google.com/privacy" rel="noreferrer">Google 隐私权政策 <span aria-hidden="true">↗</span></a><a href="https://developers.google.com/admob/ios/privacy/data-disclosure" rel="noreferrer">Google 移动广告 SDK 数据披露 <span aria-hidden="true">↗</span></a><a href="https://support.google.com/admob/answer/7676680" rel="noreferrer">非个性化广告的工作方式 <span aria-hidden="true">↗</span></a><a href="https://developers.google.com/admob/ios/privacy" rel="noreferrer">Google UMP 授权说明 <span aria-hidden="true">↗</span></a></div></section>
+<section id="zh-Hans-s6"><h2><span class="num" aria-hidden="true">06</span>调整或撤回广告授权</h2><p>进入「说明 → 隐私与广告设置」，选择「撤回同意并关闭广告」即可停止新的广告请求。如果页面显示「管理 Google 隐私选项」，你可以打开表单查看或更改向 Google 提供的授权。打开表单时会连接 Google。关闭广告不会自动删除 Google 已处理的数据，也不影响每日挑战。</p></section>
+<section id="zh-Hans-s7"><h2><span class="num" aria-hidden="true">07</span>邮件联系与本网站</h2><p>如果你发来邮件，我们会使用你的邮箱地址、邮件内容和附件回复并排查问题。请勿提供密码、付款资料或他人的个人信息。邮件服务商会为收发邮件处理相应信息。</p>
+<p>本网站按浏览器语言或网址里的语言选项显示内容。我们不设置分析类 Cookie，也不嵌入广告或分析脚本。托管服务商可能为了提供网页和保障安全，处理 IP 地址、浏览器信息、请求页面和访问时间等技术日志。打开外部链接后，相关服务按各自的隐私政策处理数据。</p></section>
+<section id="zh-Hans-s8"><h2><span class="num" aria-hidden="true">08</span>保存期限与删除</h2><p>本机记录会保留至你清除记录或删除 App。进入「战绩 → 清除本机记录」可删除游戏记录、印章、昵称和好友交手记录。此操作不会重置广告偏好或次数、取消订阅，也不会删除已经分享出去的副本。设备备份由 iOS 单独管理。</p>
+<p>我们仅在处理咨询、解决争议或履行法定义务所需期间保留支持邮件。Apple 和 Google 分别按各自规则保留数据。如需处理由它们持有的信息，请联系相应服务商。</p>
+<div class="links"><a href="https://www.apple.com/legal/privacy/data/en/app-store/" rel="noreferrer">App Store 与隐私 <span aria-hidden="true">↗</span></a><a href="https://policies.google.com/technologies/retention" rel="noreferrer">Google 的数据保留规则 <span aria-hidden="true">↗</span></a><a href="https://support.google.com/policies/" rel="noreferrer">Google 隐私帮助中心 <span aria-hidden="true">↗</span></a></div></section>
+<section id="zh-Hans-s9"><h2><span class="num" aria-hidden="true">09</span>未成年人</h2><p>本应用未专门面向儿童。建议未成年人在监护人指导下使用。监护人可以让广告保持关闭，并在设备上管理购买权限。如果你认为孩子向我们发送了个人信息，请联系我们核实或申请删除。</p></section>
+<section id="zh-Hans-s10"><h2><span class="num" aria-hidden="true">10</span>你的权利与联系方式</h2><p>根据所在地法律，你可能有权查阅、更正、删除自己的个人信息，限制或反对某些处理，撤回同意或向当地主管部门投诉。如果有隐私请求，或对第三方数据处理有疑问，请通过下方邮箱联系我们。我们可能需要核实请求。对于只存在你手机上的记录，我们无法远程查看。</p>
+<p>政策如有变化，我们会在此更新内容和日期。</p>
+<div class="links"><a href="mailto:quorthony@gmail.com" rel="noreferrer">quorthony@gmail.com</a></div></section></article></div>
+</main>
+<footer><div><span lang="zh-Hans">上海乐始信息科技有限公司</span><a href="mailto:quorthony@gmail.com">quorthony@gmail.com</a></div><a href="#top-zh-Hans">回到顶部 ↑</a></footer>
+</div>
+<div id="top-zh-Hant" lang="zh-Hant" class="edition">
+<header>
+<a class="brand" href="index.html?lang=zh-Hant"><img src="seal.png" width="50" height="50" alt="">再來一局</a>
+<nav><a href="index.html?lang=zh-Hant">使用說明</a><a href="privacy.html?lang=zh-Hant" aria-current="page">隱私權政策</a></nav>
+<details class="languages"><summary aria-label="語言 · 繁體中文"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.4"/><ellipse cx="10" cy="10" rx="3.7" ry="8.4"/><path d="M2 10h16M3 6q7 1.6 14 0M3 14q7-1.6 14 0"/></svg>繁體中文<i aria-hidden="true"></i></summary><div><a lang="en" hreflang="en" href="privacy.html?lang=en#top-en">English</a><a lang="zh-Hans" hreflang="zh-Hans" href="privacy.html?lang=zh-Hans#top-zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="privacy.html?lang=zh-Hant#top-zh-Hant" aria-current="true">繁體中文</a><a lang="ja" hreflang="ja" href="privacy.html?lang=ja#top-ja">日本語</a></div></details>
+</header>
+<main>
+<div class="hero">
+<div><h1>隱私權政策</h1>
+<p>不用註冊，戰績儲存在這支手機上。廣告預設關閉，維持關閉也能完成每天的三局挑戰。</p>
+<time datetime="2026-12-29">更新於 2026 年 12 月 29 日</time></div>
+<svg class="games" aria-hidden="true" viewBox="0 0 266 87" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-10 40 46)"><circle cx="40" cy="46" r="30"/><path d="M40 16V7M33 6h14M66 26l4-5M40 23v3M40 66v3M17 46h3M60 46h3"/><path d="M40 46l14-13" stroke="var(--red)"/><circle cx="40" cy="46" r="3.5" fill="var(--red)" stroke="none"/></g><g transform="rotate(5 134 44)"><path d="M105 26 141 11 167 32 157 64 117 76 100 56Z" fill="var(--cream)"/><path d="M105 26 127 17 144 68 117 76 100 56Z" fill="var(--red)" opacity=".16" stroke="none"/><path d="M123 6 148 80" stroke="var(--red)"/><circle cx="135.5" cy="43" r="4" fill="var(--red)" stroke="none"/></g><g transform="rotate(-6 222 42)" stroke-width="4.4"><circle cx="201" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="201" cy="43" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="43" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="43" r="6.5" stroke-dasharray="30 11" stroke="var(--red)" transform="rotate(150 243 43)"/><circle cx="201" cy="64" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="64" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="64" r="6.5" stroke-dasharray="30 11" /></g></svg>
+</div>
+<div class="columns policy"><aside class="toc"><h2>本頁目錄</h2><ol><li><a href="#zh-Hant-s1">適用範圍與營運商</a></li><li><a href="#zh-Hant-s2">儲存在手機上的紀錄</a></li><li><a href="#zh-Hant-s3">分享成績和好友挑戰</a></li><li><a href="#zh-Hant-s4">購買和訂閱</a></li><li><a href="#zh-Hant-s5">自選廣告</a></li><li><a href="#zh-Hant-s6">調整或撤回廣告授權</a></li><li><a href="#zh-Hant-s7">電子郵件和本網站</a></li><li><a href="#zh-Hant-s8">保留期間與刪除</a></li><li><a href="#zh-Hant-s9">未成年人</a></li><li><a href="#zh-Hant-s10">你的權利和聯絡方式</a></li></ol></aside>
+<article><section id="zh-Hant-s1"><h2><span class="num" aria-hidden="true">01</span>適用範圍與營運商</h2><p>上海乐始信息科技有限公司負責營運 iPhone 版《再來一局》與本支援網站。這份政策說明你在遊玩、分享、購買、開啟廣告或聯絡我們時，相關資料的處理方式。</p></section>
+<section id="zh-Hant-s2"><h2><span class="num" aria-hidden="true">02</span>儲存在手機上的紀錄</h2><p>App 在裝置上儲存每日進度、練習紀錄、成績、連續天數、往期成績、能力統計、印章、偏好與廣告次數。App 依手機的日期與時區產生每日題目，依語言設定顯示介面。我們沒有自建遊戲帳號系統、線上排行榜或雲端戰績分析服務。</p></section>
+<section id="zh-Hant-s3"><h2><span class="num" aria-hidden="true">03</span>分享成績和好友挑戰</h2><p>裝置上還會儲存選填的暱稱、隨機產生的玩家編號，以及最近 100 筆對戰紀錄。挑戰碼包含暱稱（如有填寫）、隨機編號、日期、遊戲項目與分數。拿到挑戰碼的人都能讀出這些內容，請勿在暱稱中填寫聯絡方式。</p>
+<p>由你決定是否分享挑戰碼或成績卡、透過什麼應用程式分享，以及誰會收到。App 只處理你輸入或貼上的挑戰碼，不會自動讀取剪貼簿。分數在裝置上比較，未經伺服器驗證。接收者可能保留副本，分享平台也可能依其規則處理內容。</p></section>
+<section id="zh-Hant-s4"><h2><span class="num" aria-hidden="true">04</span>購買和訂閱</h2><p>Apple 負責收款、續訂、退款和恢復購買。App 透過 StoreKit 2 核對已簽署的交易資訊，包括商品、有效狀態、到期與撤銷情形，以提供對應服務。我們不會收到你的完整銀行卡資料。</p>
+<p>Pro 月訂閱與年訂閱均會自動續訂，直到你取消為止。可在 iPhone「設定 → 你的姓名 → 訂閱項目」管理。若要恢復符合條件的購買項目，請到「今日 → Pro → 恢復購買」。</p>
+<div class="links"><a href="https://www.apple.com/legal/privacy/data/en/app-store/" rel="noreferrer">App Store 與隱私權 <span aria-hidden="true">↗</span></a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noreferrer">Apple 標準授權合約 <span aria-hidden="true">↗</span></a><a href="https://support.apple.com/en-us/118428" rel="noreferrer">如何取消訂閱 <span aria-hidden="true">↗</span></a></div></section>
+<section id="zh-Hant-s5"><h2><span class="num" aria-hidden="true">05</span>自選廣告</h2><p>廣告預設關閉。你選擇開啟後，Google 使用者訊息平台（UMP）會確認所在地區的隱私權要求，必要時顯示授權表單。保持開啟期間，App 每次啟動都會重新檢查。通過相關檢查後，App 僅向 Google AdMob 要求非個人化廣告，不要求跨 App 追蹤權限。</p>
+<p>Google 可能處理 IP 位址及由此推測的大致位置、裝置或應用程式識別碼、授權選項、廣告曝光與點擊、影片觀看紀錄、應用程式互動、當機記錄與效能資料。App 不會為廣告要求 GPS 定位權限。</p>
+<p>這些資訊可用於確認授權、投放廣告、控制曝光次數、統計成效、防範詐欺、排除故障與改善服務。非個人化廣告也可能使用識別碼限制次數及彙整統計。Google 與合作夥伴可能在境外處理資料。</p>
+<div class="links"><a href="https://policies.google.com/privacy" rel="noreferrer">Google 隱私權政策 <span aria-hidden="true">↗</span></a><a href="https://developers.google.com/admob/ios/privacy/data-disclosure" rel="noreferrer">Google 行動廣告 SDK 資料揭露 <span aria-hidden="true">↗</span></a><a href="https://support.google.com/admob/answer/7676680" rel="noreferrer">瞭解非個人化廣告 <span aria-hidden="true">↗</span></a><a href="https://developers.google.com/admob/ios/privacy" rel="noreferrer">Google UMP 授權說明 <span aria-hidden="true">↗</span></a></div></section>
+<section id="zh-Hant-s6"><h2><span class="num" aria-hidden="true">06</span>調整或撤回廣告授權</h2><p>開啟「說明 → 隱私與廣告設定」，點「撤回同意並關閉廣告」即可停止新的廣告請求。畫面如有「管理 Google 隱私權選項」，可開啟表單查看或調整向 Google 提供的授權。開啟表單會連線至 Google。關閉廣告不會自動刪除 Google 已處理的資料，也不影響每日挑戰。</p></section>
+<section id="zh-Hant-s7"><h2><span class="num" aria-hidden="true">07</span>電子郵件和本網站</h2><p>如果你寄信給我們，我們會使用你的電子郵件地址、郵件內容與附件回覆並調查問題。請勿提供密碼、付款資料或他人的個人資訊。郵件服務商會為收發郵件處理相關資訊。</p>
+<p>本網站依瀏覽器語言或網址裡的語言選項顯示內容。我們不設定分析用的 Cookie，也不嵌入廣告或分析指令碼。網站代管商可能為提供網頁與維護安全，處理 IP 位址、瀏覽器資訊、請求頁面與存取時間等技術紀錄。外部連結的服務適用各自的隱私權政策。</p></section>
+<section id="zh-Hant-s8"><h2><span class="num" aria-hidden="true">08</span>保留期間與刪除</h2><p>本機紀錄會保留到你清除紀錄或刪除 App。使用「戰績 → 清除本機紀錄」可刪除遊戲紀錄、印章、暱稱與對戰紀錄。這項操作不會重設廣告偏好或次數、取消訂閱，也不會刪除分享出去的副本。裝置備份由 iOS 另行管理。</p>
+<p>支援郵件只在處理諮詢、解決爭議或履行法律義務所需期間保留。Apple 和 Google 分別依各自規則保留資料。若需處理其持有的資料，請聯絡對應的服務商。</p>
+<div class="links"><a href="https://www.apple.com/legal/privacy/data/en/app-store/" rel="noreferrer">App Store 與隱私權 <span aria-hidden="true">↗</span></a><a href="https://policies.google.com/technologies/retention" rel="noreferrer">Google 的資料保留規則 <span aria-hidden="true">↗</span></a><a href="https://support.google.com/policies/" rel="noreferrer">Google 隱私權說明中心 <span aria-hidden="true">↗</span></a></div></section>
+<section id="zh-Hant-s9"><h2><span class="num" aria-hidden="true">09</span>未成年人</h2><p>本應用程式並非專為兒童設計。建議未成年人在監護人指導下使用。監護人可以讓廣告維持關閉，並在裝置上管理購買權限。如認為孩子曾將個人資料寄給我們，請聯絡我們查證或申請刪除。</p></section>
+<section id="zh-Hant-s10"><h2><span class="num" aria-hidden="true">10</span>你的權利和聯絡方式</h2><p>依所在地法律，你可能有權查閱、更正、刪除自己的個人資料，限制或反對特定處理、撤回同意，或向當地主管機關申訴。如有隱私權相關請求，或對第三方處理資料有疑問，請透過下方信箱聯絡我們。我們可能需要核實請求。只存在你手機上的紀錄，我們無法遠端查看。</p>
+<p>如有變動，我們會在此更新政策和日期。</p>
+<div class="links"><a href="mailto:quorthony@gmail.com" rel="noreferrer">quorthony@gmail.com</a></div></section></article></div>
+</main>
+<footer><div><span lang="zh-Hans">上海乐始信息科技有限公司</span><a href="mailto:quorthony@gmail.com">quorthony@gmail.com</a></div><a href="#top-zh-Hant">回到頂端 ↑</a></footer>
+</div>
+<div id="top-ja" lang="ja" class="edition">
+<header>
+<a class="brand" href="index.html?lang=ja"><img src="seal.png" width="50" height="50" alt="">もう一局</a>
+<nav><a href="index.html?lang=ja">サポート</a><a href="privacy.html?lang=ja" aria-current="page">プライバシーポリシー</a></nav>
+<details class="languages"><summary aria-label="言語 · 日本語"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.4"/><ellipse cx="10" cy="10" rx="3.7" ry="8.4"/><path d="M2 10h16M3 6q7 1.6 14 0M3 14q7-1.6 14 0"/></svg>日本語<i aria-hidden="true"></i></summary><div><a lang="en" hreflang="en" href="privacy.html?lang=en#top-en">English</a><a lang="zh-Hans" hreflang="zh-Hans" href="privacy.html?lang=zh-Hans#top-zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="privacy.html?lang=zh-Hant#top-zh-Hant">繁體中文</a><a lang="ja" hreflang="ja" href="privacy.html?lang=ja#top-ja" aria-current="true">日本語</a></div></details>
+</header>
+<main>
+<div class="hero">
+<div><h1>プライバシーポリシー</h1>
+<p>会員登録は不要です。成績は端末に保存されます。広告は初期設定でオフです。そのまま毎日3つのお題を楽しめます。</p>
+<time datetime="2026-12-29">更新日 2026年12月29日</time></div>
+<svg class="games" aria-hidden="true" viewBox="0 0 266 87" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-10 40 46)"><circle cx="40" cy="46" r="30"/><path d="M40 16V7M33 6h14M66 26l4-5M40 23v3M40 66v3M17 46h3M60 46h3"/><path d="M40 46l14-13" stroke="var(--red)"/><circle cx="40" cy="46" r="3.5" fill="var(--red)" stroke="none"/></g><g transform="rotate(5 134 44)"><path d="M105 26 141 11 167 32 157 64 117 76 100 56Z" fill="var(--cream)"/><path d="M105 26 127 17 144 68 117 76 100 56Z" fill="var(--red)" opacity=".16" stroke="none"/><path d="M123 6 148 80" stroke="var(--red)"/><circle cx="135.5" cy="43" r="4" fill="var(--red)" stroke="none"/></g><g transform="rotate(-6 222 42)" stroke-width="4.4"><circle cx="201" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="22" r="6.5" stroke-dasharray="30 11" /><circle cx="201" cy="43" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="43" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="43" r="6.5" stroke-dasharray="30 11" stroke="var(--red)" transform="rotate(150 243 43)"/><circle cx="201" cy="64" r="6.5" stroke-dasharray="30 11" /><circle cx="222" cy="64" r="6.5" stroke-dasharray="30 11" /><circle cx="243" cy="64" r="6.5" stroke-dasharray="30 11" /></g></svg>
+</div>
+<div class="columns policy"><aside class="toc"><h2>目次</h2><ol><li><a href="#ja-s1">対象と運営者</a></li><li><a href="#ja-s2">端末に保存される情報</a></li><li><a href="#ja-s3">結果の共有とフレンド対戦</a></li><li><a href="#ja-s4">購入とサブスクリプション</a></li><li><a href="#ja-s5">広告を利用する場合</a></li><li><a href="#ja-s6">広告への同意の変更・撤回</a></li><li><a href="#ja-s7">メールとウェブサイト</a></li><li><a href="#ja-s8">保存期間と削除</a></li><li><a href="#ja-s9">未成年の方へ</a></li><li><a href="#ja-s10">権利とお問い合わせ</a></li></ol></aside>
+<article><section id="ja-s1"><h2><span class="num" aria-hidden="true">01</span>対象と運営者</h2><p>上海乐始信息科技有限公司がiPhone用アプリ「もう一局」とこのサポートサイトを運営しています。プレイ、結果の共有、購入、広告の利用、お問い合わせに伴う情報の取り扱いを説明します。</p></section>
+<section id="ja-s2"><h2><span class="num" aria-hidden="true">02</span>端末に保存される情報</h2><p>毎日の進み具合、練習の記録、得点、連続達成日数、過去のお題の成績、分野別の集計、スタンプ、設定、広告の利用回数を端末に保存します。端末の日付とタイムゾーンからお題を決め、言語設定に応じて画面を表示します。当社はゲーム用アカウント、オンラインランキング、クラウドでの戦績分析サービスを運営していません。</p></section>
+<section id="ja-s3"><h2><span class="num" aria-hidden="true">03</span>結果の共有とフレンド対戦</h2><p>端末には任意のニックネーム、ランダムなプレイヤーID、直近100件までの対戦履歴も保存されます。対戦コードには、入力した場合のニックネーム、ID、日付、ゲームの種類、得点が含まれます。コードを受け取った人は内容を読み取れます。ニックネームに連絡先を入れないでください。</p>
+<p>コードや成績カードを共有するか、どのアプリで誰に送るかはご自身で選べます。入力または貼り付けたコードだけを処理し、クリップボードを自動で読み取ることはありません。結果は端末内で比較し、サーバーでは検証しません。共有相手がコピーを保管することがあります。共有に使うサービスには各社の方針が適用されます。</p></section>
+<section id="ja-s4"><h2><span class="num" aria-hidden="true">04</span>購入とサブスクリプション</h2><p>Appleが決済、更新、返金、購入の復元を処理します。アプリはStoreKit 2で署名付きの取引情報を検証し、商品、有効期限、失効や取り消しの有無に基づいて機能を提供します。当社がカード番号全体を受け取ることはありません。</p>
+<p>月額・年額のProは解約しない限り自動更新されます。管理はiPhoneの「設定 → 自分の名前 → サブスクリプション」から、対象の購入の復元は「今日 → Pro → 購入を復元」から行えます。</p>
+<div class="links"><a href="https://www.apple.com/legal/privacy/data/en/app-store/" rel="noreferrer">App Storeとプライバシー <span aria-hidden="true">↗</span></a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noreferrer">Apple標準使用許諾契約 <span aria-hidden="true">↗</span></a><a href="https://support.apple.com/en-us/118428" rel="noreferrer">サブスクリプションの解約方法 <span aria-hidden="true">↗</span></a></div></section>
+<section id="ja-s5"><h2><span class="num" aria-hidden="true">05</span>広告を利用する場合</h2><p>広告の初期設定はオフです。オンにすると、GoogleのUser Messaging Platform（UMP）が地域ごとのプライバシー要件を確認し、必要に応じて同意フォームを表示します。オンの間は起動時にも確認します。必要な確認が完了した場合のみ、Google AdMobにパーソナライズされていない広告をリクエストします。アプリを横断したトラッキングの許可は求めません。</p>
+<p>GoogleはIPアドレスとそこから推定したおおよその位置、端末またはアプリの識別子、同意内容、広告の表示・タップ、動画視聴、アプリの操作、クラッシュログ、パフォーマンス情報を処理する場合があります。広告のためにGPSへのアクセス許可を求めることはありません。</p>
+<p>利用目的は、同意の確認、広告配信、表示回数の制限、効果の測定、不正防止、不具合の調査、サービスの改善です。パーソナライズされていない広告でも、表示回数の管理や集計に識別子を使う場合があります。Googleと提携先が国外でデータを処理する場合があります。</p>
+<div class="links"><a href="https://policies.google.com/privacy" rel="noreferrer">Googleプライバシーポリシー <span aria-hidden="true">↗</span></a><a href="https://developers.google.com/admob/ios/privacy/data-disclosure" rel="noreferrer">Google Mobile Ads SDKのデータ開示 <span aria-hidden="true">↗</span></a><a href="https://support.google.com/admob/answer/7676680" rel="noreferrer">パーソナライズされていない広告について <span aria-hidden="true">↗</span></a><a href="https://developers.google.com/admob/ios/privacy" rel="noreferrer">Google UMPと同意設定 <span aria-hidden="true">↗</span></a></div></section>
+<section id="ja-s6"><h2><span class="num" aria-hidden="true">06</span>広告への同意の変更・撤回</h2><p>「遊び方 → プライバシーと広告」で「同意を撤回して広告をオフにする」を選ぶと、新たな広告リクエストが停止します。「Google のプライバシー設定」が表示される場合、フォームを開いてGoogleへの同意内容を確認・変更できます。フォームを開くとGoogleに接続します。広告をオフにしても、Googleがすでに処理した情報は自動では消去されません。毎日のお題は引き続き遊べます。</p></section>
+<section id="ja-s7"><h2><span class="num" aria-hidden="true">07</span>メールとウェブサイト</h2><p>お問い合わせへの回答と問題の調査のため、メールアドレス、本文、添付ファイルを利用します。パスワードや決済情報、第三者の個人情報は送らないでください。メールサービス提供者も配信のために情報を処理します。</p>
+<p>このサイトではブラウザの言語またはURLで選択した言語を使用します。アクセス解析用のCookieは設定せず、広告や解析のスクリプトも組み込みません。ホスティング事業者は、ページの配信や安全の確保のため、IPアドレス、ブラウザ情報、リクエスト先、アクセス日時などの技術ログを処理する場合があります。外部リンク先では各サービスの方針が適用されます。</p></section>
+<section id="ja-s8"><h2><span class="num" aria-hidden="true">08</span>保存期間と削除</h2><p>端末のデータは消去するかアプリを削除するまで保存されます。「成績 → この端末の記録を消去」で成績、スタンプ、ニックネーム、対戦履歴を消去できます。この操作で広告設定や回数はリセットされず、解約や共有済みのコピーの削除も行われません。端末のバックアップはiOSで別に管理されます。</p>
+<p>サポートメールはお問い合わせの対応、紛争解決、法的義務に必要な期間に限り保管します。AppleとGoogleはそれぞれの規則でデータを保管します。各社の保有情報については該当するサービスにお問い合わせください。</p>
+<div class="links"><a href="https://www.apple.com/legal/privacy/data/en/app-store/" rel="noreferrer">App Storeとプライバシー <span aria-hidden="true">↗</span></a><a href="https://policies.google.com/technologies/retention" rel="noreferrer">Googleのデータ保持方針 <span aria-hidden="true">↗</span></a><a href="https://support.google.com/policies/" rel="noreferrer">Googleプライバシーヘルプ <span aria-hidden="true">↗</span></a></div></section>
+<section id="ja-s9"><h2><span class="num" aria-hidden="true">09</span>未成年の方へ</h2><p>このアプリは特に児童を対象としたものではありません。未成年の方は保護者の方と一緒にご利用ください。保護者は広告をオフのままにして端末で購入を管理できます。お子さまが当社に個人情報を送った可能性がある場合は、確認や削除についてお問い合わせください。</p></section>
+<section id="ja-s10"><h2><span class="num" aria-hidden="true">10</span>権利とお問い合わせ</h2><p>お住まいの地域の法律により、ご自身の情報の開示・訂正・削除、処理の制限や異議の申し立て、同意の撤回、監督機関への苦情の申し立てなどが認められる場合があります。ご請求や第三者のデータ処理に関するご質問は下記へご連絡ください。ご本人の確認をお願いする場合があります。端末だけにある記録を当社が遠隔で見ることはできません。</p>
+<p>ポリシーの変更はこのページで更新日とともにお知らせします。</p>
+<div class="links"><a href="mailto:quorthony@gmail.com" rel="noreferrer">quorthony@gmail.com</a></div></section></article></div>
+</main>
+<footer><div><span lang="zh-Hans">上海乐始信息科技有限公司</span><a href="mailto:quorthony@gmail.com">quorthony@gmail.com</a></div><a href="#top-ja">ページの先頭へ ↑</a></footer>
+</div>
+</body></html>
